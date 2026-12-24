@@ -218,6 +218,10 @@ cat /home/<username>/.ssh/id_ed25519
 
 - Merge changes of divergent branches
 
+1. Switch to target branch
+2. Pull latest changes using `git pull`
+3. Merge source branch using below commands
+
 | Command                        | Description                                                |
 | ------------------------------ | ---------------------------------------------------------- |
 | `git merge <branch>`           | Fast forward merge if possible else create three way merge |
